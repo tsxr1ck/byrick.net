@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "work": "Work",
+    "about": "About"
+  },
+  "home": {
+    "title": "Selected work."
+  },
+  "filter": {
+    "all": "All",
+    "web": "Web",
+    "mobile": "Mobile",
+    "design": "Design",
+    "backend": "Backend",
+    "desktop": "Desktop",
+    "empty": "No projects in this category yet."
+  },
+  "detail": {
+    "back": "Back to work",
+    "stack": "Stack",
+    "features": "Key Features",
+    "overview": "Overview",
+    "metadata": "Metadata",
+    "year": "Year",
+    "category": "Category",
+    "visit": "Visit Project"
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "A quiet confidence in digital design. Specializing in interfaces that recede, allowing content to speak with clarity and authority.",
+    "philosophy_title": "The Philosophy",
+    "philosophy_p1": "We believe that the best design is invisible. It is a framework that supports content rather than competing with it. By employing a restrained, editorial approach, we reject the noise of modern tech tropes—no neon accents, no heavy gradients.",
+    "philosophy_p2": "Our work sits at the intersection of systematic structure and spatial discipline. We prioritize generous whitespace, precise typography, and a warm, monochromatic palette to create digital environments that feel both intimate and highly professional.",
+    "background_title": "Background",
+    "background_p1": "Founded on the principles of high-end print design translated for the screen. The journey began with a frustration toward over-designed interfaces that distracted users from their primary goals.",
+    "background_p2": "Over the years, the practice has refined a specific aesthetic—mimicking the tactile feel of physical media through tonal layering, subtle borders, and a rigorous adherence to mathematical harmony within our spatial grids.",
+    "capabilities_title": "Capabilities",
+    "cap_1": "Design Systems & Architecture",
+    "cap_2": "User Interface Design",
+    "cap_3": "Interactive Prototyping",
+    "cap_4": "Editorial Art Direction"
+  },
+  "footer": {
+    "copyright": "© {{year}} BYRICK. Less, but better.",
+    "contact": "Contact",
+    "email": "Email",
+    "archive": "Archive"
+  },
+  "profile": {
+    "title": "Software Engineer",
+    "bio": "Full-stack developer focused on architecting scalable applications and intelligent autonomous systems. Passionate about pixel-perfect UI and seamless user experiences."
+  },
+  "projects": {
+    "clinicsapp": {
+      "title": "ClinicsApp",
+      "description": "Multi-tenant clinic management system featuring automated WhatsApp integration.",
+      "body": "ClinicsApp is a modern multi-tenant clinic management platform. It streamlines doctor scheduling, patient electronic health records (EHR), and automated patient engagement. The system features a native WhatsApp bridge using Baileys to send real-time appointment confirmations, reminders, and follow-ups, reducing patient no-show rates dramatically.",
+      "features": [
+        "Multi-tenant data isolation and secure EHR storage",
+        "Automated WhatsApp appointment confirmations and reminders",
+        "Interactive scheduling dashboard for doctors and administrative staff",
+        "Real-time analytics on patient attendance and session history"
+      ]
+    },
+    "kaia": {
+      "title": "KΛIΛ",
+      "description": "Autonomous life context manager integrating scheduling and automated task routing.",
+      "body": "KΛIΛ is an autonomous personal assistant and life context manager. It runs on Bun for maximum performance and exposes a direct interface through a custom Telegram Bot. KΛIΛ integrates calendar scheduling, context-aware reminders, and automated task routing using AI-driven parsing of natural language inputs.",
+      "features": [
+        "Natural language conversation interface via Telegram Bot API",
+        "Dynamic scheduling engine that updates daily routines based on urgency",
+        "Automated routing of tasks to external calendar and notification services",
+        "Ultralight execution context running on Bun and SQLite"
+      ]
+    },
+    "anchormd": {
+      "title": "anchor.md",
+      "description": "Web application for defining project architectures and generating configuration files for Claude Code CLI.",
+      "body": "anchor.md is an interactive developer tool designed to map project architectures and export standard system configurations. By visualising dependencies and modules, anchor.md generates optimized config files designed specifically for fast onboarding and indexing by the Claude Code CLI, helping developers set up their workspace in seconds.",
+      "features": [
+        "Visual architectural project mapper and dependency graph",
+        "Automatic config generator tailored for Claude Code CLI environments",
+        "Live markdown spec preview and copy-to-clipboard functionality",
+        "Sleek, responsive client-side interface built with React and Tailwind"
+      ]
+    },
+    "clipify-asmr": {
+      "title": "Clipify ASMR",
+      "description": "Desktop platform for automated video content generation using AI models.",
+      "body": "Clipify ASMR is a specialized desktop automation application created for video content creators. Using Electron and custom FFmpeg bindings, it automates the creation of high-fidelity ASMR compilation videos. The application slices high-resolution clips, syncs them to relaxing background audio tracks, and generates ready-to-publish media files in batch operations.",
+      "features": [
+        "Desktop integration via Electron and React UI",
+        "Automated batch video slicing and FFmpeg stitching",
+        "High-fidelity spatial audio overlays and sync",
+        "Export profiles optimized for TikTok, YouTube Shorts, and Reels"
+      ]
+    }
+  }
+}

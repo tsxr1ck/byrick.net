@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "work": "Trabajo",
+    "about": "Acerca"
+  },
+  "home": {
+    "title": "Trabajo seleccionado."
+  },
+  "filter": {
+    "all": "Todo",
+    "web": "Web",
+    "mobile": "Móvil",
+    "design": "Diseño",
+    "backend": "Backend",
+    "desktop": "Escritorio",
+    "empty": "Aún no hay proyectos en esta categoría."
+  },
+  "detail": {
+    "back": "Volver al trabajo",
+    "stack": "Tecnologías",
+    "features": "Características principales",
+    "overview": "Descripción",
+    "metadata": "Detalles",
+    "year": "Año",
+    "category": "Categoría",
+    "visit": "Visitar Proyecto"
+  },
+  "about": {
+    "title": "Acerca",
+    "subtitle": "Una confianza silenciosa en el diseño digital. Especializados en interfaces que se retiran, permitiendo que el contenido hable con claridad y autoridad.",
+    "philosophy_title": "La Filosofía",
+    "philosophy_p1": "Creemos que el mejor diseño es invisible. Es un marco que apoya al contenido en lugar de competir con él. Al emplear un enfoque editorial y contenido, rechazamos el ruido de los tropos tecnológicos modernos—sin acentos neón, sin degradados pesados.",
+    "philosophy_p2": "Nuestro trabajo se encuentra en la intersección de la estructura sistemática y la disciplina espacial. Priorizamos el espacio en blanco generoso, la tipografía precisa y una paleta monocromática cálida para crear entornos digitales que se sienten tanto íntimos como altamente profesionales.",
+    "background_title": "Trayectoria",
+    "background_p1": "Fundado en los principios del diseño de impresión de alta gama traducido para la pantalla. El camino comenzó con una frustración hacia las interfaces sobre-diseñadas que distraían a los usuarios de sus objetivos principales.",
+    "background_p2": "Con los años, la práctica ha refinado una estética específica—imitando la sensación táctil de los medios físicos a través de capas tonales, bordes sutiles y una adherencia rigurosa a la armonía matemática dentro de nuestras grillas espaciales.",
+    "capabilities_title": "Capacidades",
+    "cap_1": "Sistemas de diseño y arquitectura",
+    "cap_2": "Diseño de interfaces",
+    "cap_3": "Prototipado interactivo",
+    "cap_4": "Dirección de arte editorial"
+  },
+  "footer": {
+    "copyright": "© {{year}} BYRICK. Less, but better.",
+    "contact": "Contacto",
+    "email": "Correo",
+    "archive": "Archivo"
+  },
+  "profile": {
+    "title": "Ingeniero de Software",
+    "bio": "Desarrollador full-stack enfocado en la arquitectura de aplicaciones escalables y sistemas autónomos inteligentes. Apasionado por las interfaces de usuario de píxel perfecto y experiencias de usuario fluidas."
+  },
+  "projects": {
+    "clinicsapp": {
+      "title": "ClinicsApp",
+      "description": "Sistema de gestión clínica multi-inquilino con integración automatizada de WhatsApp.",
+      "body": "ClinicsApp es una plataforma moderna de gestión de clínicas de múltiples inquilinos (multi-tenant). Optimiza la programación médica, el registro de expedientes clínicos electrónicos (EHR) y la automatización del contacto con pacientes. El sistema cuenta con un puente nativo de WhatsApp utilizando Baileys para enviar confirmaciones, recordatorios de citas y seguimientos en tiempo real, reduciendo drásticamente las tasas de inasistencia.",
+      "features": [
+        "Aislamiento de datos multi-tenant y almacenamiento seguro de EHR",
+        "Recordatorios y confirmaciones de citas automáticos por WhatsApp",
+        "Panel de programación interactivo para médicos y personal administrativo",
+        "Métricas en tiempo real sobre asistencia de pacientes e historial"
+      ]
+    },
+    "kaia": {
+      "title": "KΛIΛ",
+      "description": "Gestor de contexto de vida autónomo que integra programación y enrutamiento automatizado de tareas.",
+      "body": "KΛIΛ es un asistente personal autónomo y gestor de contexto de vida. Se ejecuta sobre Bun para un rendimiento máximo y expone una interfaz directa mediante un Bot de Telegram personalizado. KΛIΛ integra programación de calendario, recordatorios sensibles al contexto y enrutamiento automatizado de tareas utilizando procesamiento del lenguaje natural para interpretar las peticiones del usuario.",
+      "features": [
+        "Interfaz de conversación en lenguaje natural vía Telegram Bot API",
+        "Motor de programación dinámico que actualiza rutinas diarias basadas en urgencia",
+        "Enrutamiento automático de tareas a calendarios externos y servicios de notificación",
+        "Contexto de ejecución ultraligero corriendo sobre Bun y SQLite"
+      ]
+    },
+    "anchormd": {
+      "title": "anchor.md",
+      "description": "Aplicación web para definir arquitecturas de proyectos y generar archivos de configuración para Claude Code CLI.",
+      "body": "anchor.md es una herramienta interactiva para desarrolladores diseñada para mapear la arquitectura de un proyecto y exportar configuraciones del sistema estandarizadas. Al visualizar dependencias y módulos, anchor.md genera archivos de configuración optimizados y diseñados específicamente para una rápida indexación por parte de Claude Code CLI, ayudando a los desarrolladores a configurar su entorno en segundos.",
+      "features": [
+        "Mapeador visual de arquitectura de proyectos y grafos de dependencia",
+        "Generador automático de configuración optimizado para entornos de Claude Code CLI",
+        "Vista previa de especificaciones en Markdown con opción de copiado rápido",
+        "Interfaz web ligera y responsiva construida con React y Tailwind"
+      ]
+    },
+    "clipify-asmr": {
+      "title": "Clipify ASMR",
+      "description": "Plataforma de escritorio para la generación automatizada de contenido de video utilizando modelos de IA.",
+      "body": "Clipify ASMR es una aplicación de escritorio automatizada creada para creadores de contenido de video. Utilizando Electron y enlaces FFmpeg personalizados, automatiza la creación de videos de compilación ASMR de alta fidelidad. La aplicación corta fragmentos de video de alta resolución, los sincroniza con pistas de audio de fondo relajantes y genera archivos de video ready-to-publish en lote.",
+      "features": [
+        "Integración de escritorio mediante interfaz de usuario en Electron y React",
+        "Corte automatizado de video por lotes y costura con FFmpeg",
+        "Superposiciones y sincronización de audio espacial de alta fidelidad",
+        "Perfiles de exportación optimizados para TikTok, YouTube Shorts e Instagram Reels"
+      ]
+    }
+  }
+}
