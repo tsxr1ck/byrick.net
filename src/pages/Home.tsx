@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
-import { MapPin, Briefcase, Sparkles } from 'lucide-react'
 import { PROFILE } from '@/data/profile'
 import { projects, categories } from '@/data/projects'
 import { CategoryFilter } from '@/components/CategoryFilter'
@@ -14,34 +13,21 @@ const heroContainerVariants = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.12,
-      delayChildren: 0.1
+      staggerChildren: 0.1,
+      delayChildren: 0.05
     }
   }
 }
 
 const heroItemVariants = {
-  hidden: { opacity: 0, y: 16 },
+  hidden: { opacity: 0, y: 14 },
   visible: {
     opacity: 1,
     y: 0,
     transition: {
       type: 'spring' as const,
-      stiffness: 80,
-      damping: 15
-    }
-  }
-}
-
-const tagVariants = {
-  hidden: { opacity: 0, scale: 0.9 },
-  visible: {
-    opacity: 1,
-    scale: 1,
-    transition: {
-      type: 'spring' as const,
-      stiffness: 100,
-      damping: 12
+      stiffness: 90,
+      damping: 18
     }
   }
 }
@@ -61,58 +47,47 @@ export default function Home() {
         variants={heroContainerVariants}
         initial="hidden"
         animate="visible"
-        className="mb-20 md:mb-28 pt-8 space-y-8"
+        className="mb-20 md:mb-28 pt-6 space-y-8"
       >
-        {/* Organization / Status Chip */}
-        <motion.div variants={heroItemVariants} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-hover border border-outline-variant/60 shadow-sm text-xs font-semibold text-primary select-none">
-          <Sparkles className="w-3.5 h-3.5 text-secondary animate-pulse" />
+        {/* Eyebrow */}
+        <motion.div variants={heroItemVariants} className="flex items-center gap-3 text-[11px] font-semibold tracking-[0.14em] uppercase text-on-surface-variant">
           <span>{PROFILE.organization}</span>
+          <span className="w-8 h-px bg-outline-variant" aria-hidden="true" />
+          <span>{PROFILE.location}</span>
         </motion.div>
 
         {/* Heading */}
-        <motion.div variants={heroItemVariants} className="space-y-4">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-primary">
+        <motion.h1
+          variants={heroItemVariants}
+          className="font-serif text-[2.75rem] md:text-6xl lg:text-[4.25rem] font-medium tracking-tight leading-[1.05] text-primary"
+        >
+          {PROFILE.name}
+          <span className="block italic text-on-surface-dim font-normal text-[0.5em] mt-3">
             {t('profile.title')}
-          </h1>
-          
-          {/* Metadata Row */}
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px] font-medium text-on-surface-dim">
-            <div className="flex items-center gap-1.5">
-              <Briefcase className="w-4 h-4 text-on-surface-variant" />
-              <span>{PROFILE.organization}</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <MapPin className="w-4 h-4 text-on-surface-variant" />
-              <span>{PROFILE.location}</span>
-            </div>
-          </div>
-        </motion.div>
+          </span>
+        </motion.h1>
 
         {/* Biography */}
-        <motion.p 
-          variants={heroItemVariants} 
-          className="text-lg md:text-xl text-on-surface-dim leading-[1.6] max-w-2xl font-light"
+        <motion.p
+          variants={heroItemVariants}
+          className="text-[17px] md:text-lg text-on-surface-dim leading-[1.65] max-w-xl"
         >
           {t('profile.bio')}
         </motion.p>
 
-        {/* Technology Stack Chips */}
-        <motion.div 
-          variants={heroItemVariants} 
-          className="space-y-3"
-        >
-          <p className="text-xs font-semibold tracking-wider uppercase text-on-surface-variant">Core Stack</p>
+        {/* Technology Stack */}
+        <motion.div variants={heroItemVariants} className="space-y-3 pt-2">
+          <p className="text-[11px] font-semibold tracking-[0.14em] uppercase text-on-surface-variant">
+            {t('home.stack')}
+          </p>
           <div className="flex flex-wrap gap-2">
             {PROFILE.stack.map((tech) => (
-              <motion.span
+              <span
                 key={tech}
-                variants={tagVariants}
-                whileHover={{ y: -2, scale: 1.03 }}
-                whileTap={{ scale: 0.98 }}
-                className="sparkle-border text-[13px] font-medium px-4 py-2 rounded-xl cursor-default select-none shadow-sm transition-all duration-300 hover:text-primary hover:border-transparent"
+                className="text-[13px] font-medium px-3.5 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface-dim cursor-default select-none transition-colors duration-200 hover:border-accent/50 hover:text-primary"
               >
                 {tech}
-              </motion.span>
+              </span>
             ))}
           </div>
         </motion.div>
@@ -121,10 +96,10 @@ export default function Home() {
       {/* Main Work Showcase */}
       <section id="work" className="space-y-10 scroll-mt-20">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-outline-variant/60 pb-6">
-          <h2 className="text-2xl font-bold tracking-tight text-primary flex items-center gap-2">
+          <h2 className="font-serif text-3xl font-medium tracking-tight text-primary">
             {t('home.title')}
           </h2>
-          
+
           <CategoryFilter
             categories={categories}
             active={activeCategory}

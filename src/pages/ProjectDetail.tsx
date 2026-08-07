@@ -49,7 +49,7 @@ export default function ProjectDetail() {
 
       {/* Hero Header Section */}
       <div className="space-y-4 max-w-3xl">
-        <h1 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-primary leading-tight">
+        <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium tracking-tight text-primary leading-tight">
           {t(`projects.${project.id}.title`)}
         </h1>
         <p className="text-[17px] text-on-surface-dim leading-relaxed font-light">
@@ -57,15 +57,12 @@ export default function ProjectDetail() {
         </p>
       </div>
 
-      {/* Styled Project Banner */}
-      <div className="relative aspect-[16/9] md:aspect-[21/9] rounded-2xl bg-gradient-to-tr from-slate-100 to-slate-200 border border-outline-variant/60 overflow-hidden flex items-center justify-center p-8 shadow-sm">
-        {/* Soft background glow circles */}
-        <div className="absolute inset-0 opacity-40 pointer-events-none">
-          <div className="absolute top-0 right-0 w-[40%] h-[80%] rounded-full bg-indigo-200 blur-3xl" />
-          <div className="absolute bottom-0 left-0 w-[30%] h-[70%] rounded-full bg-purple-200 blur-3xl" />
-        </div>
-
-        <span className="text-8xl md:text-9xl font-black select-none text-slate-200 tracking-tighter opacity-80 z-10">
+      {/* Project Banner — editorial plate treatment */}
+      <div className="relative aspect-[16/9] md:aspect-[21/9] rounded-2xl bg-surface-container border border-border-subtle overflow-hidden flex items-center justify-center p-8">
+        <span className="absolute top-6 left-6 md:top-8 md:left-8 text-[11px] font-semibold tracking-[0.14em] uppercase text-on-surface-variant">
+          {project.category}
+        </span>
+        <span className="font-serif text-8xl md:text-9xl select-none text-outline-variant tracking-tight">
           {project.initial}
         </span>
       </div>
@@ -96,7 +93,7 @@ export default function ProjectDetail() {
                     key={feature} 
                     className="flex items-start gap-3 p-3.5 rounded-xl border border-outline-variant/60 bg-surface shadow-sm text-[14px] text-on-surface-dim leading-relaxed font-light"
                   >
-                    <div className="p-1 rounded-md bg-slate-100 border border-outline-variant/50 text-secondary shrink-0 mt-0.5">
+                    <div className="p-1 rounded-md bg-accent-soft border border-border-subtle text-on-accent-soft shrink-0 mt-0.5">
                       <Check className="w-3.5 h-3.5" strokeWidth={2.5} />
                     </div>
                     <span>{feature}</span>
@@ -123,7 +120,7 @@ export default function ProjectDetail() {
           )}
 
           {/* Metadata Card */}
-          <div className="p-6 rounded-2xl sparkle-border bg-surface shadow-sm space-y-6">
+          <div className="p-6 rounded-2xl border border-border-subtle bg-surface space-y-6">
             <h3 className="text-[11px] font-semibold tracking-wider uppercase text-on-surface-variant">
               {t('detail.metadata')}
             </h3>

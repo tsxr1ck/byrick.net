@@ -4,7 +4,8 @@
     "about": "About"
   },
   "home": {
-    "title": "Selected work."
+    "title": "Selected work.",
+    "stack": "Stack"
   },
   "filter": {
     "all": "All",
@@ -27,18 +28,18 @@
   },
   "about": {
     "title": "About",
-    "subtitle": "A quiet confidence in digital design. Specializing in interfaces that recede, allowing content to speak with clarity and authority.",
+    "subtitle": "Building multi-tenant web platforms and automated workflows with a quiet visual confidence—where robust backend architecture meets intuitive, editorial UI design.",
     "philosophy_title": "The Philosophy",
-    "philosophy_p1": "We believe that the best design is invisible. It is a framework that supports content rather than competing with it. By employing a restrained, editorial approach, we reject the noise of modern tech tropes—no neon accents, no heavy gradients.",
-    "philosophy_p2": "Our work sits at the intersection of systematic structure and spatial discipline. We prioritize generous whitespace, precise typography, and a warm, monochromatic palette to create digital environments that feel both intimate and highly professional.",
+    "philosophy_p1": "I believe that exceptional software balances frontend precision with backend stability. Technology should elevate content and business processes rather than competing with them—eschewing visual clutter in favor of clarity, speed, and function.",
+    "philosophy_p2": "My practice focuses on translating complex business needs into seamless digital tools. Through systematic component design, strong type safety, and generous spatial discipline, I build web applications that are as reliable under the hood as they are effortless to use.",
     "background_title": "Background",
-    "background_p1": "Founded on the principles of high-end print design translated for the screen. The journey began with a frustration toward over-designed interfaces that distracted users from their primary goals.",
-    "background_p2": "Over the years, the practice has refined a specific aesthetic—mimicking the tactile feel of physical media through tonal layering, subtle borders, and a rigorous adherence to mathematical harmony within our spatial grids.",
+    "background_p1": "With hands-on experience designing and deploying scalable multi-tenant platforms, I operate at the intersection of modern React frontends and cloud-native backend services.",
+    "background_p2": "From automated messaging pipelines to developer tooling and context-aware systems, my work prioritizes maintainable codebase structure, efficient database design, and high-impact user experiences.",
     "capabilities_title": "Capabilities",
-    "cap_1": "Design Systems & Architecture",
-    "cap_2": "User Interface Design",
-    "cap_3": "Interactive Prototyping",
-    "cap_4": "Editorial Art Direction"
+    "cap_1": "Multi-Tenant Web Architecture",
+    "cap_2": "Full-Stack React & Next.js Systems",
+    "cap_3": "UI / UX & Design Systems",
+    "cap_4": "Workflow & Process Automation"
   },
   "footer": {
     "copyright": "© {{year}} BYRICK. Less, but better.",
@@ -47,8 +48,8 @@
     "archive": "Archive"
   },
   "profile": {
-    "title": "Software Engineer",
-    "bio": "Full-stack developer focused on architecting scalable applications and intelligent autonomous systems. Passionate about pixel-perfect UI and seamless user experiences."
+    "title": "React & Full-Stack Engineer",
+    "bio": "Detail-oriented Full-Stack Developer specializing in multi-tenant web platforms, intuitive UIs, and automated workflows. Bridging frontend usability with robust backend architectures using React, Next.js, TypeScript, Node.js, and Supabase."
   },
   "projects": {
     "clinicsapp": {

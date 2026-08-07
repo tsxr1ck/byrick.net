@@ -9,9 +9,9 @@ export interface Profile {
 
 export const PROFILE: Profile = {
   name: "Ricardo",
-  title: "Software Engineer",
+  title: "React & Full-Stack Engineer",
   organization: "Sonoro Digital",
   location: "Guaymas, Sonora, Mexico",
-  bio: "Full-stack developer focused on architecting scalable applications and intelligent autonomous systems. Passionate about pixel-perfect UI and seamless user experiences.",
-  stack: ["React", "TypeScript", "Next.js", "Node.js", "Bun", "Supabase", "TailwindCSS", "SwiftUI"]
+  bio: "Detail-oriented Full-Stack Developer specializing in multi-tenant web platforms, intuitive UIs, and automated workflows. Bridging frontend usability with robust backend architectures using React, Next.js, TypeScript, Node.js, and Supabase.",
+  stack: ["React", "TypeScript", "Next.js", "Node.js", "Supabase", "TailwindCSS", "Bun", "SwiftUI"]
 }

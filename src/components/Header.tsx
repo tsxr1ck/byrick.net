@@ -22,7 +22,7 @@ export function Header() {
   return (
     <header id="site-header" className="sticky top-0 z-40 bg-bg/80 backdrop-blur-md border-b border-outline-variant transition-all duration-300">
       <div className="max-w-[1024px] mx-auto flex items-center justify-between h-14 px-8">
-        <button onClick={() => transitionNavigate('/', 'backward')} id="logo" className="text-[16px] font-semibold text-primary tracking-tight select-none transition-opacity duration-200 hover:opacity-60 cursor-pointer">
+        <button onClick={() => transitionNavigate('/', 'backward')} id="logo" className="font-serif italic text-[19px] text-primary tracking-tight select-none transition-opacity duration-200 hover:opacity-60 cursor-pointer">
           byrick
         </button>
 

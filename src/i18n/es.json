@@ -4,7 +4,8 @@
     "about": "Acerca"
   },
   "home": {
-    "title": "Trabajo seleccionado."
+    "title": "Trabajo seleccionado.",
+    "stack": "Stack"
   },
   "filter": {
     "all": "Todo",
@@ -27,18 +28,18 @@
   },
   "about": {
     "title": "Acerca",
-    "subtitle": "Una confianza silenciosa en el diseño digital. Especializados en interfaces que se retiran, permitiendo que el contenido hable con claridad y autoridad.",
+    "subtitle": "Desarrollando plataformas web multi-tenant y flujos de trabajo automatizados con claridad editorial—donde la arquitectura backend sólida se encuentra con un diseño de interfaz intuitivo.",
     "philosophy_title": "La Filosofía",
-    "philosophy_p1": "Creemos que el mejor diseño es invisible. Es un marco que apoya al contenido en lugar de competir con él. Al emplear un enfoque editorial y contenido, rechazamos el ruido de los tropos tecnológicos modernos—sin acentos neón, sin degradados pesados.",
-    "philosophy_p2": "Nuestro trabajo se encuentra en la intersección de la estructura sistemática y la disciplina espacial. Priorizamos el espacio en blanco generoso, la tipografía precisa y una paleta monocromática cálida para crear entornos digitales que se sienten tanto íntimos como altamente profesionales.",
+    "philosophy_p1": "Creo que el software excepcional equilibra la precisión en el frontend con la estabilidad en el backend. La tecnología debe potenciar los procesos de negocio en lugar de competir con ellos, priorizando la claridad, la velocidad y la función sobre el ruido visual.",
+    "philosophy_p2": "Mi enfoque se centra en transformar necesidades de negocio complejas en herramientas digitales fluidas. A través de un diseño de componentes sistemático, un tipado fuerte y disciplina espacial, construyo aplicaciones web tan confiables por dentro como fáciles de usar por fuera.",
     "background_title": "Trayectoria",
-    "background_p1": "Fundado en los principios del diseño de impresión de alta gama traducido para la pantalla. El camino comenzó con una frustración hacia las interfaces sobre-diseñadas que distraían a los usuarios de sus objetivos principales.",
-    "background_p2": "Con los años, la práctica ha refinado una estética específica—imitando la sensación táctil de los medios físicos a través de capas tonales, bordes sutiles y una adherencia rigurosa a la armonía matemática dentro de nuestras grillas espaciales.",
+    "background_p1": "Con experiencia práctica en el diseño y despliegue de plataformas multi-tenant escalables, me desenvuelvo en la intersección de frontends modernos en React y servicios backend nativos de la nube.",
+    "background_p2": "Desde canales de mensajería automatizados hasta herramientas para desarrolladores y sistemas autónomos, mi trabajo prioriza estructuras de código mantenibles, diseño eficiente de bases de datos y experiencias de usuario de alto impacto.",
     "capabilities_title": "Capacidades",
-    "cap_1": "Sistemas de diseño y arquitectura",
-    "cap_2": "Diseño de interfaces",
-    "cap_3": "Prototipado interactivo",
-    "cap_4": "Dirección de arte editorial"
+    "cap_1": "Arquitectura Web Multi-Tenant",
+    "cap_2": "Sistemas Full-Stack con React y Next.js",
+    "cap_3": "Diseño UI / UX y Sistemas de Diseño",
+    "cap_4": "Automatización de Procesos y Flujos"
   },
   "footer": {
     "copyright": "© {{year}} BYRICK. Less, but better.",
@@ -47,8 +48,8 @@
     "archive": "Archivo"
   },
   "profile": {
-    "title": "Ingeniero de Software",
-    "bio": "Desarrollador full-stack enfocado en la arquitectura de aplicaciones escalables y sistemas autónomos inteligentes. Apasionado por las interfaces de usuario de píxel perfecto y experiencias de usuario fluidas."
+    "title": "Ingeniero Full-Stack & React",
+    "bio": "Desarrollador Full-Stack especializado en plataformas web multi-tenant, interfaces intuitivas y flujos de trabajo automatizados. Conectando la usabilidad frontend con arquitecturas backend sólidas usando React, Next.js, TypeScript, Node.js y Supabase."
   },
   "projects": {
     "clinicsapp": {
